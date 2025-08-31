@@ -1,0 +1,7 @@
+snscrape
+pandas
+pyarrow
+scikit-learn
+nltk
+vaderSentiment
+loguru
